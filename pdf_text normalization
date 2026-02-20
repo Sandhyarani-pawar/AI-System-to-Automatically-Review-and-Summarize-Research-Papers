@@ -1,0 +1,4 @@
+def normalize_text(text):
+    text = text.replace("-\n", "")
+    text = text.replace("\n\n", "\n")
+    return text
